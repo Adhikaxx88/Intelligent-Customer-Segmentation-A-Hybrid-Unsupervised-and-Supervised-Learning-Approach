@@ -1,7 +1,24 @@
-
-venv/
+# Environments
 .env
+.venv
+venv/
+env/
 
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
 
+# Python
+__pycache__/
+*.py[cod]
+
+# OS files
 .DS_Store
 Thumbs.db
+
+# Virtual Studio Code / Cursor
+.vscode/
+.cursorignore
+
+# (Opsional) Abaikan dataset kalau kegedean
+# *.csv
